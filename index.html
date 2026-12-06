@@ -4,6 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotu Ram | Prop Firm Operations, MT5 Specialist &amp; AI Support Builder</title>
+    <meta name="description" content="IIT Patna Alumnus specializing in AI Support Hubs, MT5/MQL5 Trading Tools, Discord Community Operations, and Fintech Startup Growth.">
+
+    <!-- Open Graph / LinkedIn Colorful Link Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hotu Ram Portfolio">
+    <meta property="og:url" content="https://hoturam.github.io/portfolio/">
+    <meta property="og:title" content="Hotu Ram | IIT Alumnus · Fintech, MT5/MQL5 &amp; AI Support Builder">
+    <meta property="og:description" content="Explore live AI trader support chatbots, 20+ custom MT5/MQL5 tools, Discord community operations, and startup ecosystem work.">
+    <meta property="og:image" content="https://hoturam.github.io/portfolio/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter / X Card Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hotu Ram | IIT Alumnus · Fintech, MT5/MQL5 &amp; AI Support Builder">
+    <meta name="twitter:description" content="Explore live AI trader support chatbots, 20+ custom MT5/MQL5 tools, Discord community operations, and startup ecosystem work.">
+    <meta name="twitter:image" content="https://hoturam.github.io/portfolio/og-preview.png">
+
     <!-- Google Fonts: Inter & Fira Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -141,11 +159,6 @@
         .diagonal-ticker-band:hover .ticker-track {
             animation-play-state: paused;
         }
-        /* Crisp Status LED Blink */
-        @keyframes ledBlink {
-            0%, 45%, 100% { opacity: 1; box-shadow: 0 0 6px #34d399; }
-            50%, 90% { opacity: 0.15; box-shadow: none; }
-        }
         /* Live Status LED with Double Radar Wave */
         @keyframes ledCorePulse {
             0%, 100% { opacity: 1; box-shadow: 0 0 7px rgba(34, 197, 94, 0.95); }
@@ -163,6 +176,15 @@
         }
         .led-wave-2 {
             animation: ledWave 1.8s cubic-bezier(0, 0, 0.2, 1) 0.6s infinite;
+        }
+
+        /* Floating Mini Chat Widget */
+        .chat-popup-glass {
+            background: rgba(7, 19, 38, 0.97);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(100, 255, 218, 0.28);
+            box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.85), 0 0 24px rgba(100, 255, 218, 0.14);
         }
     </style>
 </head>
@@ -199,7 +221,7 @@
             </button>
         </div>
 
-        <!-- Mobile Dropdown Menu (Clean, Number-Free) -->
+        <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="hidden lg:hidden bg-navy-800/95 border-t border-cyan-400/10 px-6 py-4 space-y-2 text-sm">
             <a href="#about" class="mobile-link block px-3.5 py-2 rounded-lg text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">About</a>
             <a href="#opportunities" class="mobile-link block px-3.5 py-2 rounded-lg text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">Opportunities</a>
@@ -233,7 +255,7 @@
                     I decode the prop firm ecosystem.
                 </h2>
                 
-                <!-- THE TITLES SUBLINE (Reordered with Subtle Inline Badges) -->
+                <!-- THE TITLES SUBLINE -->
                 <p class="max-w-3xl text-base sm:text-lg md:text-xl mb-7 leading-[2.1] text-slate-300">
                     I build <span class="bio-badge-teal">AI Support Hubs &amp; Automation</span> alongside my work as an <span class="bio-badge">MT5/MQL5 Developer</span>, <span class="bio-badge">Community Educator</span>, and <span class="bio-badge">Online Discord Chat &amp; Trader Support</span> specialist&mdash;bridging the gap between retail traders and prop firm rules.
                 </p>
@@ -268,7 +290,7 @@
                     </a>
                 </div>
                 
-                <!-- RESUME CTA + LOCATION (Row 1) & QUICK SOCIALS WITH EMAIL FIRST (Row 2) -->
+                <!-- RESUME CTA + LOCATION & QUICK SOCIALS -->
                 <div class="space-y-4">
                     <div class="flex flex-wrap items-center gap-4 sm:gap-6">
                         <a href="#documents" class="inline-flex justify-center items-center whitespace-nowrap px-7 py-3 bg-transparent border border-slate-700 text-slate-200 font-mono text-sm rounded hover:bg-slate-800 hover:border-cyan-400/50 transition-colors duration-300">
@@ -294,39 +316,30 @@
                 </div>
             </div>
 
-            <!-- Right Column: Swinging Lanyard Identity Card (Flush with Header) -->
+            <!-- Right Column: Swinging Lanyard Identity Card -->
             <div class="lg:col-span-4 relative flex justify-center items-start">
-                <!-- Layered Dual-Tone Spotlight Glow (FTMO-Style Backlight) -->
                 <div class="pointer-events-none absolute top-32 left-1/2 -translate-x-1/2 w-[360px] h-[360px] rounded-full bg-[#1e3a8a]/50 blur-[90px]"></div>
                 <div class="pointer-events-none absolute top-44 left-1/2 -translate-x-1/2 w-[270px] h-[320px] rounded-full bg-cyan-400/20 blur-[60px]"></div>
 
-                <!-- Pendulum Assembly -->
                 <div class="lanyard-swing flex flex-col items-center relative z-10">
-                    <!-- Lanyard Strap (Flush with Header, Stretched to Center Card) -->
                     <div class="lanyard-strap w-10 h-16 lg:h-36 flex items-center justify-center overflow-hidden rounded-b-sm">
                         <span class="lanyard-strap-text font-mono text-[8px] font-semibold uppercase text-cyan-400/80 whitespace-nowrap select-none">
                             HOTU RAM &bull; IIT ALUMNUS &bull; TRADER SUPPORT
                         </span>
                     </div>
 
-                    <!-- Metal Clasp & Ring -->
                     <div class="w-8 h-3 bg-gradient-to-b from-slate-500 to-slate-800 border border-slate-400/40 rounded-b-md shadow-md -mt-0.5 z-20"></div>
                     <div class="w-4 h-2.5 border-2 border-slate-400/70 rounded-full -mt-1 z-10"></div>
 
-                    <!-- Identity Card Body -->
                     <div class="id-badge-card relative w-[295px] sm:w-[310px] rounded-2xl overflow-hidden -mt-1.5 pt-3.5 px-5 pb-4">
-                        <!-- Glossy Diagonal Sheen -->
                         <div class="id-badge-sheen pointer-events-none absolute inset-0"></div>
-
-                        <!-- Punch-Hole Slot -->
                         <div class="w-12 h-2 rounded-full bg-navy-900 border border-slate-600/60 mx-auto mb-3.5 shadow-inner"></div>
 
-                        <!-- Card Top Row: IIT Alumnus + High-Contrast Status Pill -->
                         <div class="relative z-10 flex items-center justify-between gap-2 mb-3.5">
                             <span class="bg-[#1e3a8a] text-white font-mono font-bold text-[10px] px-2.5 py-1 rounded-sm uppercase tracking-wider shadow">
                                 IIT ALUMNUS
                             </span>
-                           <span class="inline-flex items-center gap-2.5 px-2.5 py-1 rounded-full bg-[#020c1b] border border-slate-500/80 text-white font-mono text-[10px] font-semibold uppercase tracking-wide shadow">
+                            <span class="inline-flex items-center gap-2.5 px-2.5 py-1 rounded-full bg-[#020c1b] border border-slate-500/80 text-white font-mono text-[10px] font-semibold uppercase tracking-wide shadow">
                                 <span class="relative flex h-2 w-2 items-center justify-center">
                                     <span class="led-wave-1 absolute inline-flex h-full w-full rounded-full border border-emerald-400"></span>
                                     <span class="led-wave-2 absolute inline-flex h-full w-full rounded-full border border-emerald-400"></span>
@@ -336,7 +349,6 @@
                             </span>
                         </div>
 
-                        <!-- Card Identity Text (3 Balanced Lines + Brighter Sub-line) -->
                         <div class="relative z-10 text-left mb-3.5">
                             <h3 class="text-2xl font-extrabold tracking-tight uppercase text-white leading-tight">HOTU RAM</h3>
                             <p class="font-mono text-[10.5px] text-cyan-400 mt-1 leading-snug">
@@ -353,14 +365,12 @@
                             </p>
                         </div>
 
-                        <!-- Card Bottom Half: Full Circular Portrait -->
                         <div class="relative z-10 flex justify-center items-center pt-1">
                             <div class="relative w-44 h-44 rounded-full overflow-hidden border-2 border-cyan-400/50 bg-navy-900 shadow-[0_0_25px_rgba(100,255,218,0.2)]">
                                 <img src="https://drive.google.com/thumbnail?id=1qaFJyLnvD9SnmMtsEXAat9_lPj0b5Tjg&amp;sz=w800" alt="Hotu Ram" class="w-full h-full object-cover object-center scale-105 transition-transform duration-500 hover:scale-110">
                             </div>
                         </div>
 
-                        <!-- Bottom Proof-of-Work Micro Labels -->
                         <div class="relative z-10 flex items-center justify-between mt-3 pt-2.5 border-t border-slate-700/60 font-mono text-[10px] uppercase tracking-wider">
                             <span class="text-cyan-400 font-semibold">20+ MQL5 Tools</span>
                             <span class="text-slate-300 font-semibold">Live AI Bots</span>
@@ -371,11 +381,10 @@
         </div>
     </section>
 
-    <!-- Diagonal Scrolling Availability & Specialties Ticker (Pulled Higher, Violet-Purple Gradient) -->
+    <!-- Diagonal Scrolling Availability & Specialties Ticker -->
     <div class="relative w-full overflow-hidden py-4 mt-2 mb-6 select-none" aria-label="Key specialties and availability">
         <div class="diagonal-ticker-band py-2.5">
             <div class="ticker-track font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-white">
-                <!-- Sequence 1 -->
                 <div class="flex items-center shrink-0">
                     <span class="mx-4 text-white">AI Support Hubs &amp; Automated Trader Support</span>
                     <span class="text-cyan-400">&#10022;</span>
@@ -388,7 +397,6 @@
                     <span class="mx-4 text-white">Available for Immediate Joining &middot; Remote (Global)</span>
                     <span class="text-cyan-400">&#10022;</span>
                 </div>
-                <!-- Sequence 2 (Seamless Loop Duplicate) -->
                 <div class="flex items-center shrink-0" aria-hidden="true">
                     <span class="mx-4 text-white">AI Support Hubs &amp; Automated Trader Support</span>
                     <span class="text-cyan-400">&#10022;</span>
@@ -431,7 +439,6 @@
                     </p>
                 </div>
                 
-                <!-- Profile Photo -->
                 <div class="md:col-span-2 relative group w-60 h-60 sm:w-64 sm:h-64 mx-auto md:w-72 md:h-72 lg:w-80 lg:h-80 mt-2 md:mt-0">
                     <div class="absolute inset-0 border-2 border-cyan-400 rounded translate-x-3 translate-y-3 sm:translate-x-4 sm:translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-300"></div>
                     <div class="absolute inset-0 bg-navy-800 rounded z-10 overflow-hidden border border-slate-700 transition-all duration-300">
@@ -440,7 +447,6 @@
                 </div>
             </div>
 
-            <!-- What I Actually Do for Prop Firms (Aligned with X Graphic & New Resume) -->
             <div class="mt-16">
                 <h4 class="text-white font-bold text-lg sm:text-xl mb-6 flex items-center gap-2.5 tracking-wide">
                     <i class="fa-solid fa-layer-group text-cyan-400"></i>
@@ -504,7 +510,6 @@
                 </div>
             </div>
 
-            <!-- High-Contrast Blinking Green Status Pill -->
             <div class="mb-10">
                 <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-navy-900/90 border border-slate-600/80 text-white font-mono text-xs sm:text-sm font-semibold shadow-md">
                     <span class="relative flex h-3.5 w-3.5 shrink-0">
@@ -515,9 +520,7 @@
                 </div>
             </div>
 
-            <!-- 3 Prominent Target Role Cards -->
             <div class="space-y-5">
-                <!-- Role 1 -->
                 <div class="glass-card p-6 sm:p-7 rounded-xl border-l-4 border-l-cyan-400">
                     <div class="flex items-start gap-4 sm:gap-5">
                         <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 shrink-0">
@@ -538,7 +541,6 @@
                     </div>
                 </div>
 
-                <!-- Role 2 -->
                 <div class="glass-card p-6 sm:p-7 rounded-xl border-l-4 border-l-cyan-400">
                     <div class="flex items-start gap-4 sm:gap-5">
                         <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 shrink-0">
@@ -559,7 +561,6 @@
                     </div>
                 </div>
 
-                <!-- Role 3 -->
                 <div class="glass-card p-6 sm:p-7 rounded-xl border-l-4 border-l-cyan-400">
                     <div class="flex items-start gap-4 sm:gap-5">
                         <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 shrink-0">
@@ -581,7 +582,6 @@
                 </div>
             </div>
 
-            <!-- CORE EXPERTISE BLOCK (Clean Icon, No Emoji, Structured Grid) -->
             <div class="mt-10 bg-navy-900/75 p-6 sm:p-8 rounded-xl border border-slate-700/60">
                 <h5 class="text-white font-mono text-sm sm:text-base font-bold tracking-wide mb-5 flex items-center gap-2.5">
                     <i class="fa-solid fa-key text-cyan-400"></i>
@@ -633,9 +633,7 @@
                 Live proof-of-work prototypes engineered to deflect repetitive support tickets, clarify prop firm rulebooks 24/7, and streamline trader onboarding across full case studies.
             </p>
 
-            <!-- 6 Compact Front-Page Highlight Holders -->
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
-                <!-- Holder 1 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-emerald-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-emerald-400 text-xl"><i class="fa-solid fa-robot"></i></span>
@@ -645,7 +643,6 @@
                     <p class="text-xs text-slate-300 text-justify">Gemini AI assistant covering all 7 Moneta Funded programs with concise TL;DR and detailed policy breakdowns.</p>
                 </div>
 
-                <!-- Holder 2 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-cyan-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-cyan-400 text-xl"><i class="fa-solid fa-calculator"></i></span>
@@ -655,7 +652,6 @@
                     <p class="text-xs text-slate-300 text-justify">Searchable support center featuring an interactive 22:00 UTC floating-profit drawdown calculator and program rule matrices.</p>
                 </div>
 
-                <!-- Holder 3 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-cyan-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-cyan-400 text-xl"><i class="fa-solid fa-comments"></i></span>
@@ -665,7 +661,6 @@
                     <p class="text-xs text-slate-300 text-justify">Instant Q&amp;A prototype for $25K&ndash;$100K 1-Step tiers, 3 Lives Pass resets, Sumsub KYC, and USDT payouts.</p>
                 </div>
 
-                <!-- Holder 4 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-indigo-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-indigo-400 text-xl"><i class="fa-solid fa-book-open"></i></span>
@@ -675,7 +670,6 @@
                     <p class="text-xs text-slate-300 text-justify">Categorized support portal with a 3% daily loss, 6% static floor, and 2% funded risk-per-idea calculator.</p>
                 </div>
 
-                <!-- Holder 5 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-amber-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-amber-300 text-xl"><i class="fa-solid fa-file-pdf"></i></span>
@@ -685,7 +679,6 @@
                     <p class="text-xs text-slate-300 text-justify">Complete rulebook verification audits, edge-case documentation, and ticket-deflection blueprints for both firms.</p>
                 </div>
 
-                <!-- Holder 6 -->
                 <div class="glass-card p-5 rounded-xl border-t-2 border-t-emerald-400 flex flex-col">
                     <div class="flex items-center justify-between mb-3">
                         <span class="text-emerald-400 text-xl"><i class="fa-solid fa-bolt"></i></span>
@@ -696,7 +689,6 @@
                 </div>
             </div>
 
-            <!-- Single Direct CTA Button to Dedicated AI Chatbots Page -->
             <div class="text-center">
                 <a href="ai-support-chatbots.html" class="group inline-flex items-center gap-3 px-7 py-3.5 bg-cyan-400/10 border border-cyan-400 text-cyan-400 font-mono text-xs sm:text-sm font-semibold rounded hover:bg-cyan-400 hover:text-navy-900 transition-all duration-300 shadow-[0_0_15px_rgba(100,255,218,0.18)]">
                     <i class="fa-solid fa-robot"></i>
@@ -764,7 +756,7 @@
         </div>
     </section>
 
-    <!-- Experience (Synced with Updated Resume) -->
+    <!-- Experience -->
     <section id="experience" class="py-20 md:py-24">
         <div class="max-w-7xl mx-auto px-6 lg:px-10">
             <div class="mb-12">
@@ -778,7 +770,7 @@
             </div>
             
             <div class="space-y-12">
-                <!-- Job 1: MT5/MQL5 Specialist & Systematic FX/CFD Trader -->
+                <!-- Job 1 -->
                 <div class="relative pl-4 md:pl-0">
                     <div class="md:grid md:grid-cols-12 md:gap-8 items-start">
                         <div class="hidden md:block md:col-span-3 text-right font-mono text-xs lg:text-sm text-cyan-400 pt-1 whitespace-nowrap">
@@ -798,7 +790,7 @@
                     </div>
                 </div>
 
-                <!-- Job 2: Peer Community Educator & Trader Support -->
+                <!-- Job 2 -->
                 <div class="relative pl-4 md:pl-0">
                     <div class="md:grid md:grid-cols-12 md:gap-8 items-start">
                         <div class="hidden md:block md:col-span-3 text-right font-mono text-xs lg:text-sm text-cyan-400 pt-1 whitespace-nowrap">
@@ -817,7 +809,7 @@
                     </div>
                 </div>
 
-                <!-- Job 3: Startup Incubation Executive (Research Analyst) -->
+                <!-- Job 3 -->
                 <div class="relative pl-4 md:pl-0">
                     <div class="md:grid md:grid-cols-12 md:gap-8 items-start">
                         <div class="hidden md:block md:col-span-3 text-right font-mono text-xs lg:text-sm text-cyan-400 pt-1 whitespace-nowrap">
@@ -840,7 +832,7 @@
         </div>
     </section>
 
-    <!-- Verified Technical Profiles (GitHub & Kaggle Discussion Expert) -->
+    <!-- Verified Technical Profiles -->
     <section id="profiles" class="py-20 md:py-24 bg-navy-800/50 border-t border-slate-800/70">
         <div class="max-w-7xl mx-auto px-6 lg:px-10">
             <div class="mb-12">
@@ -854,7 +846,6 @@
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
-                <!-- GitHub Card -->
                 <a href="https://github.com/HotuRam" target="_blank" rel="noopener noreferrer" class="glass-card p-6 rounded-lg block group">
                     <div class="flex items-center justify-between mb-4">
                         <div class="flex items-center gap-3">
@@ -875,7 +866,6 @@
                     </div>
                 </a>
 
-                <!-- Kaggle Discussion Expert Card -->
                 <a href="https://www.kaggle.com/hoturam" target="_blank" rel="noopener noreferrer" class="glass-card p-6 rounded-lg block group">
                     <div class="flex items-center justify-between mb-4">
                         <div class="flex items-center gap-3">
@@ -924,60 +914,188 @@
         </div>
     </section>
 
-    <!-- Pill-Style Footer with Email First -->
-    <footer class="py-12 text-center border-t border-slate-800/80 bg-[#020c1b]">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col items-center">
-            <button onclick="scrollToTopSmooth()" type="button" aria-label="Go to top" class="mb-7 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-navy-800 border border-cyan-400/40 text-cyan-400 font-mono text-xs hover:bg-cyan-400 hover:text-navy-900 transition-colors cursor-pointer">
-                <i class="fa-solid fa-arrow-up"></i>
-                <span>Back to Top</span>
-            </button>
+    <!-- Pro Multi-Column Institutional Footer + Financial Market Disclaimer -->
+    <footer class="pt-16 pb-10 border-t border-slate-800/80 bg-[#040c18] text-left">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
 
-            <!-- Social Links Floating Pill Bar (Email First) -->
-            <div class="inline-flex flex-wrap justify-center items-center gap-1.5 sm:gap-2 px-3 py-2 rounded-full bg-navy-800/80 border border-slate-700/70 shadow-inner mb-6">
-                <a href="mailto:hotu_1912ph06@iitp.ac.in" title="IITP Email" aria-label="IITP Email" class="w-9 h-9 rounded-full flex items-center justify-center text-cyan-400 bg-cyan-400/10 hover:bg-cyan-400 hover:text-navy-900 transition-colors">
-                    <i class="fa-solid fa-envelope text-base"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/hotu-ram/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn" class="w-9 h-9 rounded-full flex items-center justify-center text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">
-                    <i class="fa-brands fa-linkedin text-base"></i>
-                </a>
-                <a href="https://github.com/HotuRam" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub" class="w-9 h-9 rounded-full flex items-center justify-center text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">
-                    <i class="fa-brands fa-github text-base"></i>
-                </a>
-                <a href="https://www.kaggle.com/hoturam" target="_blank" rel="noopener noreferrer" title="Kaggle Discussion Expert" aria-label="Kaggle" class="w-9 h-9 rounded-full flex items-center justify-center text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">
-                    <i class="fa-brands fa-kaggle text-base"></i>
-                </a>
-                <a href="https://x.com/Hotu_Ram" target="_blank" rel="noopener noreferrer" title="X (Professional — @Hotu_Ram)" aria-label="X Professional" class="inline-flex items-center gap-1 px-2.5 h-9 rounded-full text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">
-                    <i class="fa-brands fa-x-twitter text-sm"></i><span class="text-[10px] font-mono uppercase">Pro</span>
-                </a>
-                <a href="https://x.com/HotuGoyal" target="_blank" rel="noopener noreferrer" title="X (Casual / Trading — @HotuGoyal)" aria-label="X Casual" class="inline-flex items-center gap-1 px-2.5 h-9 rounded-full text-slate-300 hover:text-cyan-400 hover:bg-cyan-400/10 transition-colors">
-                    <i class="fa-brands fa-x-twitter text-sm"></i><span class="text-[10px] font-mono uppercase">Casual</span>
-                </a>
+            <!-- Top Row: Brand & Socials + 4 Organized Link Columns -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12">
+
+                <!-- Brand + Social Icons Column -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl font-extrabold tracking-tight text-white uppercase">Hotu <span class="text-cyan-400">Ram</span></span>
+                        <span class="bg-[#1e3a8a] text-white font-mono font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase tracking-wider">IIT Alumnus</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-xs">
+                        MT5/MQL5 Specialist, AI Trader Support Builder &amp; Community Operations — Jaipur, India (Remote Worldwide).
+                    </p>
+
+                    <!-- Clean Icon Row -->
+                    <div class="flex flex-wrap items-center gap-3 pt-1 text-lg text-slate-300">
+                        <a href="mailto:hotu_1912ph06@iitp.ac.in" title="Institutional Email — hotu_1912ph06@iitp.ac.in" aria-label="Institutional Email" class="w-9 h-9 rounded-lg bg-navy-800/80 border border-slate-700/70 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-solid fa-envelope text-sm"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/hotu-ram/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-navy-800/80 border border-slate-700/70 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="https://github.com/HotuRam" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub" class="w-9 h-9 rounded-lg bg-navy-800/80 border border-slate-700/70 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-brands fa-github text-sm"></i>
+                        </a>
+                        <a href="https://www.kaggle.com/hoturam" target="_blank" rel="noopener noreferrer" title="Kaggle" aria-label="Kaggle" class="w-9 h-9 rounded-lg bg-navy-800/80 border border-slate-700/70 flex items-center justify-center hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-brands fa-kaggle text-sm"></i>
+                        </a>
+                        <a href="https://x.com/Hotu_Ram" target="_blank" rel="noopener noreferrer" title="X (Professional — @Hotu_Ram)" aria-label="X Professional" class="h-9 px-2.5 rounded-lg bg-navy-800/80 border border-slate-700/70 inline-flex items-center gap-1 hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-brands fa-x-twitter text-xs"></i><span class="text-[10px] font-mono uppercase">Pro</span>
+                        </a>
+                        <a href="https://x.com/HotuGoyal" target="_blank" rel="noopener noreferrer" title="X (Casual / Trading — @HotuGoyal)" aria-label="X Casual" class="h-9 px-2.5 rounded-lg bg-navy-800/80 border border-slate-700/70 inline-flex items-center gap-1 hover:border-cyan-400 hover:text-cyan-400 transition-colors">
+                            <i class="fa-brands fa-x-twitter text-xs"></i><span class="text-[10px] font-mono uppercase">Casual</span>
+                        </a>
+                    </div>
+
+                    <div class="pt-1">
+                        <button onclick="scrollToTopSmooth()" type="button" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-navy-800/80 border border-slate-700 text-cyan-400 font-mono text-[11px] hover:border-cyan-400 hover:bg-cyan-400/10 transition-colors cursor-pointer">
+                            <i class="fa-solid fa-arrow-up text-[10px]"></i>
+                            <span>Back to Top</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Column 1: Portfolio Pages (All 4 Sub-Pages) -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-4">Portfolio Pages</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="ai-support-chatbots.html" class="hover:text-cyan-400 transition-colors">AI Support Chatbots</a></li>
+                        <li><a href="discord-wizard.html" class="hover:text-cyan-400 transition-colors">Discord Educator</a></li>
+                        <li><a href="mt5-specialist.html" class="hover:text-cyan-400 transition-colors">MT5 Specialist</a></li>
+                        <li><a href="startup-ops.html" class="hover:text-cyan-400 transition-colors">Startup Ops</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Explore -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-4">On This Page</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="#about" class="hover:text-cyan-400 transition-colors">About Me</a></li>
+                        <li><a href="#opportunities" class="hover:text-cyan-400 transition-colors">Target Roles</a></li>
+                        <li><a href="#ai-support" class="hover:text-cyan-400 transition-colors">Live Prototypes</a></li>
+                        <li><a href="#competencies" class="hover:text-cyan-400 transition-colors">Core Competencies</a></li>
+                        <li><a href="#experience" class="hover:text-cyan-400 transition-colors">Career Experience</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Resources & Profiles -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-4">Resources</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="CV.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">Master Resume (PDF)</a></li>
+                        <li><a href="cover_letter.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">Cover Letter (PDF)</a></li>
+                        <li><a href="https://github.com/HotuRam" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors inline-flex items-center gap-1">GitHub Code <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-500"></i></a></li>
+                        <li><a href="https://www.kaggle.com/hoturam" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors inline-flex items-center gap-1">Kaggle Profile <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-slate-500"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Direct Contact -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-4">Direct Contact</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li>
+                            <a href="mailto:hotu_1912ph06@iitp.ac.in" class="hover:text-cyan-400 transition-colors break-all text-xs font-mono">hotu_1912ph06@iitp.ac.in</a>
+                        </li>
+                        <li>
+                            <a href="mailto:theiitianict@gmail.com" class="hover:text-cyan-400 transition-colors break-all text-xs font-mono">theiitianict@gmail.com</a>
+                        </li>
+                        <li>
+                            <button type="button" onclick="openQuickChat()" class="hover:text-cyan-400 transition-colors text-left inline-flex items-center gap-1.5 text-cyan-400 font-medium cursor-pointer">
+                                <i class="fa-regular fa-comment-dots text-xs"></i> Send Quick Query
+                            </button>
+                        </li>
+                    </ul>
+                </div>
             </div>
 
-            <!-- Clickable Email Pills -->
-            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-6 font-mono text-xs">
-                <a href="mailto:hotu_1912ph06@iitp.ac.in" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/70 border border-slate-700/70 text-slate-300 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
-                    <i class="fa-solid fa-envelope text-cyan-400 text-[11px]"></i> hotu_1912ph06@iitp.ac.in
-                </a>
-                <a href="mailto:theiitianict@gmail.com" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/70 border border-slate-700/70 text-slate-300 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
-                    <i class="fa-solid fa-envelope text-cyan-400 text-[11px]"></i> theiitianict@gmail.com
-                </a>
-            </div>
+            <!-- Horizontal Divider -->
+            <div class="border-t border-slate-800/90 pt-8 space-y-4 text-[11.5px] leading-relaxed text-slate-500">
+                <p>
+                    <strong class="text-slate-400">Educational &amp; Portfolio Disclaimer:</strong> All content, custom MetaTrader 5 (MQL5) indicators, scripts, AI support chatbot prototypes, drawdown calculators, and market commentary showcased on this website are presented strictly for educational, analytical, and professional portfolio demonstration purposes. Nothing published on this site constitutes financial, investment, legal, or trading advice, nor an offer or solicitation to buy or sell any financial instrument.
+                </p>
+                <p>
+                    <strong class="text-slate-400">Financial Markets &amp; Risk Notice:</strong> Trading foreign exchange (FX), contracts for difference (CFDs), commodities (including Gold/XAUUSD), equity indices, futures, and digital assets carries a high level of risk and may not be suitable for every individual. Past analytical performance, backtesting outputs, or simulated trading results do not guarantee or predict future outcomes. Hotu Ram is not a registered broker, investment advisor, or financial institution and does not accept client funds or manage external trading capital.
+                </p>
+                <p>
+                    <strong class="text-slate-400">Trademarks &amp; Third-Party Prototypes:</strong> MetaTrader 4, MetaTrader 5, and MQL5 are registered trademarks of MetaQuotes Ltd. Any independent AI support web hubs, rulebook summaries, or workflow prototypes shown in case studies are self-initiated portfolio demonstrations built from publicly available documentation and do not imply official endorsement or partnership unless explicitly stated.
+                </p>
 
-            <p class="font-mono text-xs sm:text-sm text-slate-200 font-semibold mb-3">
-                &copy; 2026 Hotu Ram &middot; IIT Alumnus
-            </p>
-
-            <!-- Specialty Tag Pills -->
-            <div class="flex flex-wrap justify-center gap-2 font-mono text-[11px]">
-                <span class="px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-400">MT5/MQL5 Specialist</span>
-                <span class="px-3 py-1 rounded-full bg-navy-800/80 border border-slate-700/60 text-slate-300">Trader Support &amp; Community Management</span>
-                <span class="px-3 py-1 rounded-full bg-navy-800/80 border border-slate-700/60 text-slate-300">AI Chatbots &amp; Automation</span>
+                <div class="pt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-400 font-mono">
+                    <p>&copy; 2026 Hotu Ram. All Rights Reserved.</p>
+                    <p class="text-[11px] text-slate-500">Jaipur, Rajasthan, India &middot; Remote Worldwide</p>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- Interactive Scripts (Mobile Menu & Go to Top) -->
+    <!-- Floating Mini Chat / Query Widget (Bottom-Right) -->
+    <div id="quick-chat-wrapper" class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <!-- Expandable Chat Box -->
+        <div id="quick-chat-box" class="hidden chat-popup-glass w-[310px] sm:w-[340px] rounded-2xl overflow-hidden mb-3">
+            <!-- Header -->
+            <div class="px-4 py-3 bg-navy-800/95 border-b border-slate-700/80 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="relative w-8 h-8 rounded-full bg-cyan-400/15 border border-cyan-400/40 flex items-center justify-center text-cyan-400">
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                        <span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-400 border-2 border-navy-800"></span>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold text-white leading-tight">Quick Query &middot; Hotu Ram</p>
+                        <p class="text-[10px] font-mono text-cyan-400">Sends to IITP Institutional Mail</p>
+                    </div>
+                </div>
+                <button id="chat-close-btn" type="button" aria-label="Close chat" class="text-slate-400 hover:text-white p-1 transition-colors cursor-pointer">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <!-- Intro Bubble + Form -->
+            <div class="p-4 space-y-3">
+                <div class="bg-navy-800/90 border border-slate-700/70 rounded-xl rounded-tl-sm px-3.5 py-2.5 text-xs text-slate-200 leading-relaxed">
+                    Hi 👋 Have a question, role, or project in mind? Drop your details below and I&rsquo;ll get back to you directly.
+                </div>
+
+                <form id="quick-chat-form" class="space-y-2.5">
+                    <input type="text" id="chat-name" name="name" required placeholder="Your Name"
+                        class="w-full px-3 py-2 rounded-lg bg-navy-900/90 border border-slate-700 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 transition-colors">
+
+                    <input type="email" id="chat-email" name="email" required placeholder="Your Email"
+                        class="w-full px-3 py-2 rounded-lg bg-navy-900/90 border border-slate-700 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 transition-colors">
+
+                    <textarea id="chat-query" name="message" rows="3" required placeholder="Write your query or opportunity..."
+                        class="w-full px-3 py-2 rounded-lg bg-navy-900/90 border border-slate-700 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 transition-colors resize-none"></textarea>
+
+                    <button id="chat-submit-btn" type="submit"
+                        class="w-full py-2.5 px-4 rounded-lg bg-cyan-400 text-navy-900 font-mono text-xs font-bold hover:bg-cyan-500 transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-paper-plane text-[11px]"></i>
+                        <span>Send Message</span>
+                    </button>
+                </form>
+
+                <!-- Feedback Status -->
+                <div id="chat-status" class="hidden text-[11px] font-mono rounded-lg px-3 py-2 leading-snug"></div>
+            </div>
+        </div>
+
+        <!-- Floating Launcher Button -->
+        <button id="quick-chat-toggle" type="button" aria-label="Open quick query chat"
+            class="group inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-navy-800 border border-cyan-400/60 text-white shadow-[0_8px_28px_rgba(0,0,0,0.65),0_0_16px_rgba(100,255,218,0.25)] hover:bg-cyan-400 hover:text-navy-900 transition-all duration-300 cursor-pointer">
+            <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-85"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+            </span>
+            <i class="fa-solid fa-comment-dots text-base text-cyan-400 group-hover:text-navy-900 transition-colors"></i>
+            <span class="font-mono text-xs font-semibold hidden sm:inline">Ask a Question</span>
+        </button>
+    </div>
+
+    <!-- Interactive Scripts (Mobile Menu, Smooth Scroll & Quick Chat Mailer) -->
     <script>
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -1000,6 +1118,76 @@
         function scrollToTopSmooth() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
+
+        // Quick Chat Widget Logic
+        const chatBox = document.getElementById('quick-chat-box');
+        const chatToggle = document.getElementById('quick-chat-toggle');
+        const chatClose = document.getElementById('chat-close-btn');
+        const chatForm = document.getElementById('quick-chat-form');
+        const chatStatus = document.getElementById('chat-status');
+        const chatSubmitBtn = document.getElementById('chat-submit-btn');
+
+        function openQuickChat() {
+            chatBox.classList.remove('hidden');
+            document.getElementById('chat-name').focus();
+        }
+
+        chatToggle.addEventListener('click', () => {
+            chatBox.classList.toggle('hidden');
+            if (!chatBox.classList.contains('hidden')) {
+                document.getElementById('chat-name').focus();
+            }
+        });
+
+        chatClose.addEventListener('click', () => {
+            chatBox.classList.add('hidden');
+        });
+
+        chatForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('chat-name').value.trim();
+            const email = document.getElementById('chat-email').value.trim();
+            const message = document.getElementById('chat-query').value.trim();
+
+            chatSubmitBtn.disabled = true;
+            chatSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-[11px]"></i><span>Sending...</span>';
+            chatStatus.className = 'hidden';
+
+            try {
+                const res = await fetch('https://formsubmit.co/ajax/hotu_1912ph06@iitp.ac.in', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name: name,
+                        email: email,
+                        message: message,
+                        _subject: 'New Portfolio Query from ' + name,
+                        _template: 'table'
+                    })
+                });
+
+                if (res.ok) {
+                    chatStatus.textContent = 'Sent! Your message has been delivered to hotu_1912ph06@iitp.ac.in.';
+                    chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-emerald-500/15 border border-emerald-400/40 text-emerald-300';
+                    chatForm.reset();
+                } else {
+                    throw new Error('FormSubmit response error');
+                }
+            } catch (err) {
+                const subject = encodeURIComponent('Portfolio Query from ' + name);
+                const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nQuery:\n' + message);
+                window.location.href = 'mailto:hotu_1912ph06@iitp.ac.in?subject=' + subject + '&body=' + body;
+                chatStatus.textContent = 'Opened your email client to send directly to hotu_1912ph06@iitp.ac.in.';
+                chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-cyan-400/10 border border-cyan-400/30 text-cyan-300';
+            } finally {
+                chatSubmitBtn.disabled = false;
+                chatSubmitBtn.innerHTML = '<i class="fa-solid fa-paper-plane text-[11px]"></i><span>Send Message</span>';
+            }
+        });
     </script>
 
     <!-- GoatCounter Privacy-Friendly Analytics -->
