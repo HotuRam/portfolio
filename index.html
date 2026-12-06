@@ -1144,50 +1144,64 @@
         });
 
         chatForm.addEventListener('submit', async (e) => {
-            e.preventDefault();
+    e.preventDefault();
 
-            const name = document.getElementById('chat-name').value.trim();
-            const email = document.getElementById('chat-email').value.trim();
-            const message = document.getElementById('chat-query').value.trim();
+    const name = document.getElementById('chat-name').value.trim();
+    const email = document.getElementById('chat-email').value.trim();
+    const message = document.getElementById('chat-query').value.trim();
 
-            chatSubmitBtn.disabled = true;
-            chatSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-[11px]"></i><span>Sending...</span>';
-            chatStatus.className = 'hidden';
+    chatSubmitBtn.disabled = true;
+    chatSubmitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-[11px]"></i><span>Sending...</span>';
+    chatStatus.className = 'hidden';
 
-            try {
-                const res = await fetch('https://formsubmit.co/ajax/hotu_1912ph06@iitp.ac.in', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        'Accept': 'application/json'
-                    },
-                    body: JSON.stringify({
-                        name: name,
-                        email: email,
-                        message: message,
-                        _subject: 'New Portfolio Query from ' + name,
-                        _template: 'table'
-                    })
-                });
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 10000);
 
-                if (res.ok) {
-                    chatStatus.textContent = 'Sent! Your message has been delivered to hotu_1912ph06@iitp.ac.in.';
-                    chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-emerald-500/15 border border-emerald-400/40 text-emerald-300';
-                    chatForm.reset();
-                } else {
-                    throw new Error('FormSubmit response error');
-                }
-            } catch (err) {
-                const subject = encodeURIComponent('Portfolio Query from ' + name);
-                const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nQuery:\n' + message);
-                window.location.href = 'mailto:hotu_1912ph06@iitp.ac.in?subject=' + subject + '&body=' + body;
-                chatStatus.textContent = 'Opened your email client to send directly to hotu_1912ph06@iitp.ac.in.';
-                chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-cyan-400/10 border border-cyan-400/30 text-cyan-300';
-            } finally {
-                chatSubmitBtn.disabled = false;
-                chatSubmitBtn.innerHTML = '<i class="fa-solid fa-paper-plane text-[11px]"></i><span>Send Message</span>';
-            }
+    try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            signal: controller.signal,
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                access_key: 'a1c92a7b-9945-471f-b08f-d0fc6e7c255c',
+                subject: 'New Portfolio Query from ' + name,
+                from_name: 'Hotu Ram Portfolio',
+                name: name,
+                email: email,
+                message: message
+            })
         });
+
+        clearTimeout(timeoutId);
+        const data = await res.json().catch(() => ({}));
+
+        if (res.ok && data.success) {
+            chatStatus.textContent = 'Sent! Your message has been delivered to hotu_1912ph06@iitp.ac.in.';
+            chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-emerald-500/15 border border-emerald-400/40 text-emerald-300';
+            chatForm.reset();
+        } else {
+            throw new Error(data.message || 'Web3Forms response error');
+        }
+    } catch (err) {
+        clearTimeout(timeoutId);
+        if (err.name === 'AbortError') {
+            chatStatus.textContent = 'Request timed out. Please email hotu_1912ph06@iitp.ac.in directly.';
+            chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-amber-500/15 border border-amber-400/40 text-amber-300';
+        } else {
+            const subject = encodeURIComponent('Portfolio Query from ' + name);
+            const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nQuery:\n' + message);
+            window.location.href = 'mailto:hotu_1912ph06@iitp.ac.in?subject=' + subject + '&body=' + body;
+            chatStatus.textContent = 'Opened your email client to send directly to hotu_1912ph06@iitp.ac.in.';
+            chatStatus.className = 'block text-[11px] font-mono rounded-lg px-3 py-2 leading-snug bg-cyan-400/10 border border-cyan-400/30 text-cyan-300';
+        }
+    } finally {
+        chatSubmitBtn.disabled = false;
+        chatSubmitBtn.innerHTML = '<i class="fa-solid fa-paper-plane text-[11px]"></i><span>Send Message</span>';
+    }
+});
     </script>
 
     <!-- GoatCounter Privacy-Friendly Analytics -->
